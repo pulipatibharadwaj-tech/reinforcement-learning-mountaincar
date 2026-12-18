@@ -31,7 +31,6 @@ The agent learns through interaction with the environment, receiving rewards and
 
 ## Repository Structure
 
-```text
 reinforcement-learning-mountaincar/
 │
 ├── src/
@@ -55,7 +54,6 @@ reinforcement-learning-mountaincar/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-```
 
 ## Project Workflow
 
