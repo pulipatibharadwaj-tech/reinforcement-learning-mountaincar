@@ -97,9 +97,8 @@ Refer to the experiment notebooks for the actual results, graphs, and analysis.
 
 ## 8. Team Members
 
-1. [Your Full Name]
-2. [Teammate's Full Name]
-
+1. Bharadwaj Pulipati
+2. Yaswanth Godavarthi
 ## 9. Conclusion
 
 This project demonstrates the application of tabular Q-Learning to the MountainCar environment, with a focus on learning effective control strategies and evaluating their energy efficiency.
