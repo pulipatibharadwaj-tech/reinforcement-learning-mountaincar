@@ -1,32 +1,35 @@
-# MountainCar Energy Control Using Tabular Q-Learning
+# Reinforcement Learning – MountainCar Energy Control
 
-## 1. Project Overview
+## Project Overview
 
-This project explores Reinforcement Learning (RL) using the MountainCar-v0 environment from Gymnasium.
+This project applies Reinforcement Learning (RL) to the MountainCar environment using **Tabular Q-Learning**.
 
-The main objective is to train an intelligent agent using **Tabular Q-Learning** to control a car and reach the mountain's goal while considering energy efficiency.
+The main objective is to train an intelligent agent to drive an underpowered car up a hill by learning an effective sequence of actions while considering energy-efficient control.
 
-## 2. Project Objectives
+The agent learns through interaction with the environment, receiving rewards and improving its policy over multiple training episodes.
 
-- Understand the MountainCar-v0 reinforcement learning environment.
-- Implement a tabular Q-Learning agent.
-- Experiment with different hyperparameters and training strategies.
-- Evaluate the agent's success rate and performance.
-- Analyze energy consumption and control efficiency.
-- Explore risks, monitoring, and retraining strategies.
+## Project Objectives
 
-## 3. Technologies Used
+- Understand the MountainCar reinforcement learning problem.
+- Implement and configure the MountainCar environment.
+- Develop a Tabular Q-Learning agent.
+- Train the agent using multiple random seeds.
+- Evaluate the trained agent's performance.
+- Analyse energy consumption and control behaviour.
+- Identify risks, monitor performance and discuss retraining strategies.
+
+## Technologies Used
 
 - Python
-- Gymnasium
 - NumPy
 - Pandas
-- PyTorch
 - Matplotlib
 - Seaborn
+- PyTorch
+- Gymnasium
 - Jupyter Notebook
 
-## 4. Repository Structure
+## Repository Structure
 
 ```text
 reinforcement-learning-mountaincar/
@@ -42,65 +45,120 @@ reinforcement-learning-mountaincar/
 │   ├── 04_final_agent_and_energy_2.ipynb
 │   └── 05_risks_monitoring_retraining_2.ipynb
 │
+├── results/
+│   └── models/
+│       ├── README.md
+│       ├── q_table_seed0.pt
+│       ├── q_table_seed1.pt
+│       └── q_table_seed2.pt
+│
+├── README.md
 ├── requirements.txt
-├── .gitignore
-└── README.md
+└── .gitignore
 ```
 
-## 5. Project Workflow
+## Project Workflow
 
-1. **Problem and Environment:** Define the problem and understand the MountainCar environment.
-2. **Sanity Checks:** Validate the environment, state discretization, and baseline behaviour.
-3. **Q-Learning Experiments:** Train the agent and investigate hyperparameters.
-4. **Final Agent and Energy Analysis:** Evaluate the final agent and analyze its energy efficiency.
-5. **Risks, Monitoring and Retraining:** Investigate possible risks and strategies for monitoring and retraining.
+### 1. Problem Definition and Environment
+Introduces the MountainCar problem, its state space, action space, reward structure and environment configuration.
 
-## 6. Installation and Setup
+### 2. Sanity Checks
+Performs initial environment checks and validates the basic functionality of the reinforcement learning setup.
 
-Clone the repository:
+### 3. Q-Learning Experiments
+Implements Tabular Q-Learning and trains the agent using three different random seeds (0, 1 and 2).
+
+### 4. Final Agent and Energy Evaluation
+Loads the trained Q-tables, evaluates the final agents and analyses their performance and energy-related behaviour.
+
+### 5. Risks, Monitoring and Retraining
+Discusses potential risks, performance monitoring, limitations and possible retraining strategies.
+
+## Installation and Setup
+
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/pulipatibharadwaj-tech/reinforcement-learning-mountaincar.git
-```
-
-Move into the project directory:
-
-```bash
 cd reinforcement-learning-mountaincar
 ```
 
-Install the dependencies:
+### Step 2: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate it:
+
+**Windows:**
+```bash
+venv\Scripts\activate
+```
+
+**Linux/macOS:**
+```bash
+source venv/bin/activate
+```
+
+### Step 3: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Launch Jupyter Notebook:
+### Step 4: Start Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-Open the notebooks in the `notebooks/` directory and execute them in numerical order.
+Open the notebooks in the `notebooks/` directory and follow them in numerical order.
 
-## 7. Evaluation
+## Trained Models
 
-The project evaluates the agent using measures including:
+The trained Q-learning models are stored in:
 
-- Success rate
-- Number of steps to reach the goal
-- Energy consumption / number of pushes
-- Comparison with baseline agents
-- Performance on evaluation episodes
+```text
+results/models/
+```
 
-Refer to the experiment notebooks for the actual results, graphs, and analysis.
+The repository contains three trained model files:
 
-## 8. Team Members
+- `q_table_seed0.pt`
+- `q_table_seed1.pt`
+- `q_table_seed2.pt`
 
-1. Bharadwaj Pulipati
-2. Yaswanth Godavarthi
-## 9. Conclusion
+These models are used by the final evaluation and monitoring notebooks.
 
-This project demonstrates the application of tabular Q-Learning to the MountainCar environment, with a focus on learning effective control strategies and evaluating their energy efficiency.
+## Evaluation
 
-The experiments provide insight into reinforcement learning, agent performance, and the importance of evaluation and monitoring.
+The project evaluates the learned policy through the MountainCar environment.
+
+The evaluation considers:
+
+- Agent performance.
+- Learning behaviour across different random seeds.
+- Reward and episode performance.
+- Energy-related control behaviour.
+- Model limitations and potential improvements.
+
+## Limitations and Future Improvements
+
+- Improve the efficiency of the learned policy.
+- Experiment with different learning rates and exploration strategies.
+- Compare additional reinforcement learning algorithms.
+- Improve energy consumption measurements.
+- Investigate more advanced approaches such as Deep Q-Networks (DQN).
+
+## Team Members
+
+- Bharadwaj Pulipati
+- Yaswanth Godavarthi
+  
+
+## Conclusion
+
+This project demonstrates the application of Tabular Q-Learning to the MountainCar reinforcement learning problem.
+
+Through environment setup, experimentation, model training and evaluation, the project explores how an agent can learn effective control strategies through repeated interaction with its environment.
